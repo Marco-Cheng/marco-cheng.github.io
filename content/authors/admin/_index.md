@@ -48,7 +48,7 @@ highlight_name: true
 ---
 ## Evaluating AI. Generating Data. Scaling Intelligence.
 
-I am Zerui Cheng (程泽瑞), a research scientist at [ByteDance Seed](https://seed.bytedance.com/en/) working on code pretrain. I was a Ph.D. student at [Princeton University](https://www.princeton.edu/) advised by [Prof. Pramod Viswanath](https://ece.princeton.edu/people/pramod-viswanath) (en route to finish in 2027). My previous research focuses on **Evaluation of LLMs and Agents** and **Synthetic Data**, two pillars for building self-evolving agents for long-horizon tasks.
+I am Zerui Cheng (程泽瑞), a research scientist at [ByteDance Seed](https://seed.bytedance.com/en/) working on code pretrain. I was a Ph.D. student at [Princeton University](https://www.princeton.edu/) advised by [Prof. Pramod Viswanath](https://ece.princeton.edu/people/pramod-viswanath) (en route to finish in 2027). My previous research focuses on **Evaluation of LLMs and Agents** and **Synthetic Data**, two pillars for building self-evolving long-horizon agents.
 
 I was previously a Quant Research Intern at **Citadel Securities**, working on AI agents for Quantitative Finance, and a Student Researcher at [ByteDance Seed](https://seed.bytedance.com/en/) and [Tencent Hy](https://hunyuan.tencent.com/), contributing to Seed 1.8, Seed 2.0 Pro, Hy3 Preview and Hy3. Before Princeton, I received my B.Eng. in Computer Science from the [Yao Class](https://iiis.tsinghua.edu.cn/en/yaoclass/) at [Tsinghua University](https://tsinghua.edu/), graduating **summa cum laude** and receiving the **Yao Award**.
 
