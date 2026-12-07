@@ -1,6 +1,6 @@
 ---
 title: Zerui Cheng (程泽瑞)
-role: Research Scientist at ByteDance Seed Code Pretrain
+role: Research Scientist
 avatar_filename: avatar.jpg
 
 bio: " "
@@ -32,8 +32,8 @@ social:
     link: https://www.linkedin.com/in/zerui-cheng/
     icon_pack: fab
 organizations:
-  - name: Princeton University
-    url: https://www.princeton.edu/
+  - name: ByteDance Seed
+    url: https://seed.bytedance.com/en/
 education:
   courses:
     - year: ""
