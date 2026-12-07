@@ -1,6 +1,6 @@
 ---
 title: Zerui Cheng (程泽瑞)
-role: Research Scientist at ByteDance Seed
+role: Research Scientist at ByteDance Seed Code Pretrain
 avatar_filename: avatar.jpg
 
 bio: " "
